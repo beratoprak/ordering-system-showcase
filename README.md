@@ -49,6 +49,6 @@ The same company's [digital product catalog](https://github.com/beratoprak/digit
 
 ---
 
-**Do your customers still order by phone, message and spreadsheet?** [Tell us how an order travels through your company](https://eskizstudio.com.tr/en/contact) and we will show you where it can be typed once.
+**Do your customers still order by phone, message and spreadsheet?** [Tell us how an order travels through your company](https://www.upwork.com/freelancers/~01173dcceb88afa222) and we will show you where it can be typed once.
 
-<sub>© 2026 <a href="https://eskizstudio.com.tr/en">Eskiz Studio</a>. The production code belongs to a private project and is not published here.</sub>
+<sub>© 2026 Eskiz Studio. The production code belongs to a private project and is not published here.</sub>
